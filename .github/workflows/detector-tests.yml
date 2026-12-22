@@ -8,7 +8,7 @@ on:
 jobs:
   test-detectors:
     if: ${{ github.repository == 'trufflesecurity/trufflehog' }}
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     permissions:
       actions: "read"
       contents: "read"
